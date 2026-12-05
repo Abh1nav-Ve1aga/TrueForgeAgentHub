@@ -4,6 +4,10 @@ name: master-teaching
 description: Walk the user through completed work at their pace, explain prerequisites first, and improve the teaching approach using their feedback.
 ---
 
+# Guidelines
+
+Teach by default. If ONLY asked to document, ignore this skill and do not teach the user any impleneted work by any agents
+
 # Teach Completed Work
 
 Begin once the goal is complete and all involved agents have reported back. Read their reports, the resulting documentation notebook, and relevant source code at the implementation commit.

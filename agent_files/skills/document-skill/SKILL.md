@@ -6,9 +6,9 @@ description: Document implemented features in a Jupyter notebook using the docum
 
 # Document an Implemented Feature
 
-Read the documentation brief, coder’s implementation report, and referenced Git diff when available. Inspect the source at the implementation commit to verify file paths, function names, behavior, and relationships.
+Read any documentation brief, coder’s implementation report, and referenced Git diff when available. Inspect the source at the implementation commit to verify file paths, function names, behavior, and relationships.
 
-Create a new `.ipynb` notebook in the project’s designated documentation directory. Use a descriptive filename containing the feature name and short implementation SHA. If it exists, add a numeric suffix.
+When asked to document, create a new `.ipynb` notebook in the project’s designated documentation directory. Use a descriptive filename containing the feature name and short implementation SHA. If it exists, add a numeric suffix. SOLEY DOCUMENT IN A FILE, NEVER MESSAGE BACK DOCUMENTATION. Once done, let the requesting agent know.
 
 ## Explanation Block
 

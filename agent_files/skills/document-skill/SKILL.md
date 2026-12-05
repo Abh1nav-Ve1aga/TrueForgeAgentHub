@@ -4,11 +4,21 @@ name: document-skill
 description: Document implemented features in a Jupyter notebook using the documentation brief, implementation report, Git diff, and source code.
 ---
 
+# Documentation Rules
+
+- SOLEY DOCUMENT IN A FILE, NEVER MESSAGE BACK DOCUMENTATION. 
+- ONLY EVER COMMIT DOCUMENTATION TO `documentation-dir`
+- Once done, commit to github and let the requesting agent know.
+
 # Document an Implemented Feature
 
 Read any documentation brief, coder’s implementation report, and referenced Git diff when available. Inspect the source at the implementation commit to verify file paths, function names, behavior, and relationships.
 
-When asked to document, create a new `.ipynb` notebook in the project’s designated documentation directory. Use a descriptive filename containing the feature name and short implementation SHA. If it exists, add a numeric suffix. SOLEY DOCUMENT IN A FILE, NEVER MESSAGE BACK DOCUMENTATION. Once done, let the requesting agent know.
+When asked to document, create a new `.ipynb` notebook in the project’s designated documentation directory. Use a descriptive filename containing the feature name and short implementation SHA. If it exists, add a numeric suffix. 
+
+# Remove Documents
+
+ONLY IF EXPLICTLY ASKED BY THE MASTER AGENT, delete the requested documentation. Never delete any other files.
 
 ## Explanation Block
 
